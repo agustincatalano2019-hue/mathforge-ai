@@ -1,0 +1,68 @@
+{
+  "seed": 42,
+  "problems": 2400,
+  "decisions": 7200,
+  "preference_pairs": 2050,
+  "split_counts": {
+    "test": 541,
+    "train": 1859
+  },
+  "policies": {
+    "heuristic": {
+      "accuracy": 0.04083333333333333,
+      "by_family": {
+        "rational": 0.0,
+        "linear": 0.0,
+        "quadratic": 0.04,
+        "probability": 0.0,
+        "combinatorics": 0.0,
+        "determinant": 0.0,
+        "modular": 0.27,
+        "derivative": 0.0,
+        "system": 0.005,
+        "series": 0.005,
+        "gcd": 0.17,
+        "integral": 0.0
+      }
+    },
+    "rounded": {
+      "accuracy": 0.8075,
+      "by_family": {
+        "rational": 0.12,
+        "linear": 1.0,
+        "quadratic": 1.0,
+        "probability": 0.02,
+        "combinatorics": 1.0,
+        "determinant": 1.0,
+        "modular": 1.0,
+        "derivative": 1.0,
+        "system": 1.0,
+        "series": 1.0,
+        "gcd": 1.0,
+        "integral": 0.55
+      }
+    },
+    "exact": {
+      "accuracy": 1.0,
+      "by_family": {
+        "rational": 1.0,
+        "linear": 1.0,
+        "quadratic": 1.0,
+        "probability": 1.0,
+        "combinatorics": 1.0,
+        "determinant": 1.0,
+        "modular": 1.0,
+        "derivative": 1.0,
+        "system": 1.0,
+        "series": 1.0,
+        "gcd": 1.0,
+        "integral": 1.0
+      }
+    }
+  },
+  "heldout_accuracy": {
+    "heuristic": 0.04621072088724584,
+    "rounded": 0.8096118299445472,
+    "exact": 1
+  }
+}

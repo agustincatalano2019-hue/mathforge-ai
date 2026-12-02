@@ -1,0 +1,23 @@
+test_all_families (test_mathforge.Tests.test_all_families) ... ok
+test_audit (test_mathforge.Tests.test_audit) ... ok
+test_boolean (test_mathforge.Tests.test_boolean) ... ok
+test_deterministic (test_mathforge.Tests.test_deterministic) ... ok
+test_exponent (test_mathforge.Tests.test_exponent) ... ok
+test_external (test_mathforge.Tests.test_external) ... ok
+test_fraction_equivalence (test_mathforge.Tests.test_fraction_equivalence) ... ok
+test_function (test_mathforge.Tests.test_function) ... ok
+test_invalid_truth (test_mathforge.Tests.test_invalid_truth) ... ok
+test_pipeline (test_mathforge.Tests.test_pipeline) ... ok
+test_polynomial_padding (test_mathforge.Tests.test_polynomial_padding) ... ok
+test_power (test_mathforge.Tests.test_power) ... ok
+test_precedence (test_mathforge.Tests.test_precedence) ... ok
+test_set_order (test_mathforge.Tests.test_set_order) ... ok
+test_unknown_policy (test_mathforge.Tests.test_unknown_policy) ... ok
+test_vector_order (test_mathforge.Tests.test_vector_order) ... ok
+test_wrong (test_mathforge.Tests.test_wrong) ... ok
+test_zero_division (test_mathforge.Tests.test_zero_division) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.114s
+
+OK

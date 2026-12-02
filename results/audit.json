@@ -1,0 +1,47 @@
+{
+  "adversarial_inputs": [
+    {
+      "input": "__import__('os').system('echo unsafe')",
+      "rejected": true
+    },
+    {
+      "input": "open('secret')",
+      "rejected": true
+    },
+    {
+      "input": "(1).__class__",
+      "rejected": true
+    },
+    {
+      "input": "[x for x in range(9)]",
+      "rejected": true
+    },
+    {
+      "input": "2**100000",
+      "rejected": true
+    },
+    {
+      "input": "1/0",
+      "rejected": true
+    },
+    {
+      "input": "True",
+      "rejected": true
+    },
+    {
+      "input": "99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+      "rejected": true
+    },
+    {
+      "input": "1.5",
+      "rejected": true
+    },
+    {
+      "input": "lambda: 1",
+      "rejected": true
+    }
+  ],
+  "all_rejected": true,
+  "metamorphic_cases": 1200,
+  "metamorphic_passed": 1200
+}
